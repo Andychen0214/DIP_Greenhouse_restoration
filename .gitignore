@@ -1,0 +1,24 @@
+# Assignment prompt & course PDFs (NEVER commit)
+題目與規則.pdf
+
+# Large model weights, third-party repos & intermediate caches
+weights/
+third_party/
+report_assets/
+
+# Submission packaging copies & archives
+*_期末專題/
+*.zip
+
+# Draft/editable report formats, final report PDFs & helper scripts with local scratch paths
+report/
+src/fix_fig1_and_eqs.py
+src/update_user_docx.py
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+Thumbs.db
